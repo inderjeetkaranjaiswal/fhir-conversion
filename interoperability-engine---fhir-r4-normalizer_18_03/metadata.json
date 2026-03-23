@@ -1,0 +1,5 @@
+{
+  "name": "Interoperability Engine - FHIR R4 Normalizer",
+  "description": "Enterprise-grade healthcare data normalization engine that converts raw clinical notes, CSVs, and EMR exports into ABDM-compliant HL7 FHIR R4 Bundles using Gemini 3 Flash.",
+  "requestFramePermissions": []
+}
